@@ -1,2 +1,1 @@
-* Debugging information
-    * How to enable driver log output
+* [Debugging information](https://github.com/polygraphene/ALVR/wiki/Debugging)
