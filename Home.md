@@ -1,1 +1,2 @@
 * [Debugging information](https://github.com/polygraphene/ALVR/wiki/Debugging)
+* [List of tested VR games and experiences](https://github.com/polygraphene/ALVR/wiki/List-of-tested-VR-games-and-experiences)
