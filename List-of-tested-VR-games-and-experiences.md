@@ -19,4 +19,4 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | Free | SteamVR | Oculus Go | Yes | Very fun experience, but very short.
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | Free | SteamVR | Oculus Go | Yes | Looks good, controls well with gamepad. |
 
-* Playable means that the game works well without 6DoF and either a gamepad or keyboard/mouse, without the need for Vive/Touch controllers.
+&ast; Playable means that the game works well without 6DoF and either a gamepad or keyboard/mouse, without the need for Vive/Touch controllers.
