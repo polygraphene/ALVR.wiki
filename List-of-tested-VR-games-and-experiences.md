@@ -1,7 +1,7 @@
 Here you'll find a list of SteamVR games that have been tested with ALVR. It should also be possible to run Oculus Rift games through [Revive](https://github.com/LibreVR/Revive), but currently no games listed here have been tested with it.
 
-| Game          | Genre | Price | Type | Tested with | Playable | Notes |
-|:--------------|:------|:------|:-----|:------------|:---------|:------|
+| Game          | Genre | Price | Type | Tested with | Playable* | Notes |
+|:--------------|:------|:------|:-----|:------------|:----------|:------|
 | [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | €36,99 | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Impressive, but UI is still not perfect. Mod is still in development. |
 | [Anderson](https://store.steampowered.com/app/863220/Anderson/) | Adventure | Free | SteamVR | Oculus Go | No | Looks good, but I could only look around. |
 | [Buzz Aldrin: Cycling Pathways to Mars](https://store.steampowered.com/app/608000/Buzz_Aldrin_Cycling_Pathways_to_Mars/) | Education, Experience | Free | SteamVR | Oculus Go | Yes | Works flawlessly. |
@@ -18,3 +18,5 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | Free | SteamVR | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | Free | SteamVR | Oculus Go | Yes | Very fun experience, but very short.
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | Free | SteamVR | Oculus Go | Yes | Looks good, controls well with gamepad. |
+
+* Playable means that the game works well without 6DoF and either a gamepad or keyboard/mouse, without the need for Vive/Touch controllers.
