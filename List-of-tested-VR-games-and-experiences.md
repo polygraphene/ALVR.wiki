@@ -2,7 +2,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 
 | Game          | Genre | Price | Type | Tested with | Playable | Notes |
 |:--------------|:------|:------|:-----|:------------|:---------|:------|
-| [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | €36,99 / | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Impressive, but UI is still not perfect. Mod is still in development. |
+| [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | €36,99 | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Impressive, but UI is still not perfect. Mod is still in development. |
 | [Anderson](https://store.steampowered.com/app/863220/Anderson/) | Adventure | Free | SteamVR | Oculus Go | No | Looks good, but I could only look around. |
 | [Buzz Aldrin: Cycling Pathways to Mars](https://store.steampowered.com/app/608000/Buzz_Aldrin_Cycling_Pathways_to_Mars/) | Education, Experience | Free | SteamVR | Oculus Go | Yes | Works flawlessly. |
 | [Colosse](https://store.steampowered.com/app/464540/Colosse/) | Animation | Free | SteamVR | Oculus Go | Yes | Flawless. |
@@ -13,7 +13,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [Larkin building by Frank Lloyd Wright](https://store.steampowered.com/app/814700/Larkin_building_by_Frank_Lloyd_Wright/) | Simulation / Casual | Free | SteamVR | Oculus Go | Barely | Can warp around with Oculus Go controller. |
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | Free | SteamVR | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social | Free | SteamVR | Oculus Go | No | Uncontrollable. |
-| [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | €36,99€ | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
+| [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | €36,99 | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
 | [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | Free | SteamVR | Oculus Go | No | Looks alright, but uncontrollable. |
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | Free | SteamVR | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | Free | SteamVR | Oculus Go | Yes | Very fun experience, but very short.
