@@ -20,6 +20,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/) | SImulation, Multiplayer, Online | €19,99 | SteamVR | Oculus Go | No | It runs, but controls are not functional. Can control mouse, but mouse pointer only shows on desktop screen. Can possibly still be controlled this way. Gamepad unresponsive. |
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | Free | SteamVR | Oculus Go | Yes | Very fun experience, but very short.
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | Free | SteamVR | Oculus Go | Yes | Looks good, controls well with gamepad. |
+| [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual | $29.99 | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 
 &ast; Type indicates if the game supports VR natively (through SteamVR or Rift) or needs something else, like a mod, to work
 
