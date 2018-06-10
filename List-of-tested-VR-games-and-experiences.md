@@ -20,6 +20,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | Free | SteamVR | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
 | [Subnautica]() | Simulation, Exploration | €18,39 | SteamVR | Oculus Go | Yes | Absolutely gorgeous-looking game. Problem with gamepad spinning the view around, but this is fixable. Not entirely sure what fixed it, but try disabling controller and enabling fake base station in ALVR. Great game, this the absolute BEST ALVR experience for me so far, worth the money. |
 | [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/) | SImulation, Multiplayer, Online | €19,99 | SteamVR | Oculus Go | No | It runs, but controls are not functional. Can control mouse, but mouse pointer only shows on desktop screen. Can possibly still be controlled this way. Gamepad unresponsive. |
+| [VRChat](https://store.steampowered.com/app/438100/VRChat/) | Social | Free | SteamVR | Oculus Go | Yes | Impressive, but trigger button of Oculus Go doesn't work well. Works well with keyboard and mouse, or Gamepad.
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | Free | SteamVR | Oculus Go | Yes | Very fun experience, but very short.
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | Free | SteamVR | Oculus Go | Yes | Looks good, controls well with gamepad. |
 
