@@ -3,6 +3,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | Game          | Genre | Price | Type* | Tested with | Playable** | Notes |
 |:--------------|:------|:------|:------|:------------|:-----------|:------|
 | [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | €36,99 | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Impressive, but UI is still not perfect. Mod is still in development. |
+| [Allumette](https://store.steampowered.com/app/460850/Allumette/) | Animation, Experience | Free | SteamVR | Oculus Go | Yes | Requires only one click on the Oculus Go trigger, then plays a 20-min stop-motion style animation. |
 | [Anderson](https://store.steampowered.com/app/863220/Anderson/) | Adventure | Free | SteamVR | Oculus Go | No | Looks good, but I could only look around. |
 | [Buzz Aldrin: Cycling Pathways to Mars](https://store.steampowered.com/app/608000/Buzz_Aldrin_Cycling_Pathways_to_Mars/) | Education, Experience | Free | SteamVR | Oculus Go | Yes | Works flawlessly. |
 | [Colosse](https://store.steampowered.com/app/464540/Colosse/) | Animation | Free | SteamVR | Oculus Go | Yes | Flawless. |
