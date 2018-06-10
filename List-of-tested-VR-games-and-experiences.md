@@ -13,16 +13,15 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [Larkin building by Frank Lloyd Wright](https://store.steampowered.com/app/814700/Larkin_building_by_Frank_Lloyd_Wright/) | Simulation / Casual | Free | SteamVR | Oculus Go | Barely | Can warp around with Oculus Go controller. |
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | Free | SteamVR | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social | Free | SteamVR | Oculus Go | No | Uncontrollable. |
+| [Redout Demo](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | Free | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | €36,99 | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
 | [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | Free | SteamVR | Oculus Go | No | Looks alright, but uncontrollable. |
+| [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual | $29.99 | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | Free | SteamVR | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
 | [Subnautica]() | Simulation, Exploration | €18,39 | SteamVR | Oculus Go | Yes | Absolutely gorgeous-looking game. Problem with gamepad spinning the view around, but this is fixable. Not entirely sure what fixed it, but try disabling controller and enabling fake base station in ALVR. Great game, this the absolute BEST ALVR experience for me so far, worth the money. |
 | [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/) | SImulation, Multiplayer, Online | €19,99 | SteamVR | Oculus Go | No | It runs, but controls are not functional. Can control mouse, but mouse pointer only shows on desktop screen. Can possibly still be controlled this way. Gamepad unresponsive. |
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | Free | SteamVR | Oculus Go | Yes | Very fun experience, but very short.
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | Free | SteamVR | Oculus Go | Yes | Looks good, controls well with gamepad. |
-| [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual | $29.99 | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
-| [Redout Demo](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | Free | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
-
 
 &ast; Type indicates if the game supports VR natively (through SteamVR or Rift) or needs something else, like a mod, to work
 
