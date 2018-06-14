@@ -7,7 +7,7 @@ ALVR is a great software that allows you to enjoy PC VR Gaming on Oculus Go. By 
 This Guide will teach you how to setup a Cloud Server for VR Gaming through ALVR. Altogether you will need a few pieces of hardware and a few pieces of software. Here's an overview of the process: 
 
 1. Setup a VPN Network through ZeroTier.
-2. Setup your VR Headset and sideload ALVR on it
+2. Setup your VR Headset and install ALVR on it
 3. Setup a Cloud Server through Paperspace. Connect it to your ZeroTier Network and install the ALVR Server on it.
 4. Add an extra router to your network at home to act as a wireless VPN Bridge to your ZeroTier Network.
 5. Connect your VR Headset to your VPN Router and open ALVR.
@@ -53,7 +53,14 @@ NOTE* You will also need to install VPN Software on your Cloud Server. This is c
 
 # Step 2: Setup your Oculus Go for Cloud Gaming
 
-In this section you will learn how to setup your Oculus Go to take Advantage of Cloud Gaming through ALVR. ALVR is not available in the Oculus Store. You will need to sideload it in order to use it. This section will show you how to setup your Oculus Go and install ALVR on it.
+In this section you will learn how to setup your Oculus Go to take Advantage of Cloud Gaming through ALVR. This section will show you how to setup your Oculus Go and install ALVR on it.
+
+EDIT: ALVR can now be accessed through the Oculus Store. We will leave the original instructions below for those that want/need to set it up manually. Here are the new instructions:
+
+* VISIT THE [ALVR CODE PAGE](https://alvr-dist.appspot.com/) AND GENERATE YOUR CODE FOR ALVR.
+* VISIT THE OCULUS WEB STORE AND GO TO THE [REDEEM CODE](https://secure.oculus.com/redeem-code) SECTION. Redeem the Code that you generated from ALVR. Restart your Headset. The ALVR App will show up in the _Not Installed_ section of your Library on your headset. Install it and will show up as a normal App in your Library.
+
+_ORIGINAL INSTRUCTIONS FOR SIDELOADING:_  
 
 * Complete the initial setup of your Oculus Go with your Smartphone (the Oculus App will guide you through this process).
 * Open the [Oculus Developer Website](https://dashboard.oculus.com/organization/create) on your computer. Choose to create a new Organization (it can be named anything that you want)
