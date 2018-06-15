@@ -14,6 +14,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [INVASION!](https://store.steampowered.com/app/503630/INVASION/) | Short Animation | Free | SteamVR | Oculus Go | Yes | Short animation in 3D. Flawless and cute. |
 | [Larkin building by Frank Lloyd Wright](https://store.steampowered.com/app/814700/Larkin_building_by_Frank_Lloyd_Wright/) | Simulation / Casual | Free | SteamVR | Oculus Go | Barely | Can warp around with Oculus Go controller. |
 | [Poly Runner VR](https://store.steampowered.com/app/462910/Poly_Runner_VR/) | Arcade/Infinite Runner | Free | SteamVR | Oculus Go | Yes | 'Tilt' and 'Look' Control Schemes work flawlessly. 'Gamepad' control scheme is constantly holding analog stick to the left. Tested with Xbox One Controller. 
+| [Project Cars](https://store.steampowered.com/app/234630/Project_CARS/) | Racing Simulation | $29.99 | SteamVR | Oculus Go | Yes | May need to configure HMD reset through 'Virtual Reality' in-game settings. Tested with Xbox One Controller. 
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | Free | SteamVR | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social | Free | SteamVR | Oculus Go | No | Uncontrollable. |
 | [Redout Demo](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | Free | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
