@@ -1,4 +1,4 @@
-Here you'll find a list of SteamVR games that have been tested with ALVR. It should also be possible to run Oculus Rift games through [Revive](https://github.com/LibreVR/Revive), but currently no games listed here have been tested with it.
+Here you'll find a list of SteamVR games that have been tested with ALVR. It is also be possible to run Oculus Rift games through [Revive](https://github.com/LibreVR/Revive), and games tested with that setup will be indicated as such.
 
 | Game          | Genre | Price | Type* | Tested with | Playable** | Notes |
 |:--------------|:------|:------|:------|:------------|:-----------|:------|
