@@ -14,7 +14,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It sho
 | [Hand Simulator](https://store.steampowered.com/app/657200/Hand_Simulator/) | Simulation? | $1.99 | SteamVR | Oculus Go | Yes | Played with KB/M, the HMD mainly serves as a viewer for the game, 100% functional. 
 | [INVASION!](https://store.steampowered.com/app/503630/INVASION/) | Short Animation | Free | SteamVR | Oculus Go | Yes | Short animation in 3D. Flawless and cute. |
 | [Larkin building by Frank Lloyd Wright](https://store.steampowered.com/app/814700/Larkin_building_by_Frank_Lloyd_Wright/) | Simulation / Casual | Free | SteamVR | Oculus Go | Barely | Can warp around with Oculus Go controller. |
-| [Lucky's Tale](https://www.oculus.com/experiences/rift/909129545868758/) | Platformer | Free | Oculus Home | Yes | 100% Working, tested with Xbox One Controller. 
+| [Lucky's Tale](https://www.oculus.com/experiences/rift/909129545868758/) | Platformer | Free | Oculus Home/Revive | Yes | 100% Working, tested with Xbox One Controller. 
 | [Poly Runner VR](https://store.steampowered.com/app/462910/Poly_Runner_VR/) | Arcade/Infinite Runner | Free | SteamVR | Oculus Go | Yes | 'Tilt' and 'Look' Control Schemes work flawlessly. 'Gamepad' control scheme is constantly holding analog stick to the left. Tested with Xbox One Controller. 
 | [Project Cars](https://store.steampowered.com/app/234630/Project_CARS/) | Racing Simulation | $29.99 | SteamVR | Oculus Go | Yes | May need to configure HMD reset through 'Virtual Reality' in-game settings. Tested with Xbox One Controller. 
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | Free | SteamVR | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
