@@ -7,7 +7,7 @@
 - Windows 10 64bits
 - SteamVR is installed and the install path is `C:\Program Files (x86)\Steam\steamapps\common\SteamVR`
 
-#### 2. Try to terminate `vrserver.exe`, `vrcompositor.exe`, `vrmonitor.exe` from Task Manager.
+#### 2. Try to terminate `vrserver.exe`, `vrcompositor.exe`, `vrmonitor.exe` from Task Manager and retry.
 
 ## Got "A key component of Steam VR isn't working properly" error
 
@@ -15,7 +15,7 @@
 
 ## Experience packet loss. (i.e. Got some visual artifacts or broken video frame.)
 
-#### Try the followings.
+#### 1. Try the followings.
 - Connect with 5GHz 802.11ac Wi-Fi or connect wired LAN to headset
 - Lowering video bitrate
 - Enlarge video buffer
@@ -24,7 +24,7 @@
 
 ## IP Address is not displayed on ALVR.exe
 
-#### It maybe a network issue
+#### 1. It maybe a network issue
 
 - Confirm that the headset and PC are connected in the same LAN
 - Check the firewall settings (Permit UDP/9944 port)
