@@ -29,3 +29,14 @@
 - Confirm that the headset and PC are connected in the same LAN
 - Check the firewall settings (Permit UDP/9944 port)
 - If you can use adb, run `adb shell ping -c 5 (IP Address of PC)` then check success of ping
+- Use a tool like [iperf](https://iperf.fr) to test your local wireless bandwidth, especially UDP.
+
+## Submitting Bug Reports and Getting Help
+#### 1. Use the Issue Tracker in this repositry
+- Read [Open Issues]( https://github.com/polygraphene/ALVR/issues) and see if you can find help there.
+- Read [Closed Issues](https://github.com/polygraphene/ALVR/issues?q=is%3Aissue+is%3Aclosed) and see if someone else solved the same problem you are having
+- If there is an open thread with the same problem you are having and it is unresolved, subscribe to the thread and report the symptoms you are seeing as well.
+- If you do not see your issue/bug in the issue tracker, submit a new issue and include the following:
+  - Error messages or problems you are seeing
+  - When these errors occur and how frequently
+  - Basic system specifications (CPU, GPU, memory, wired or wireless to the host PC, wireless router brand/model if it's a network issue) 
