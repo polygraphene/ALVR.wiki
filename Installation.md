@@ -39,3 +39,5 @@
 5. Headset name will appear in the server tab of ALVR.exe
 ![Client](https://github.com/polygraphene/ALVR/wiki/installation/select-device.png)
 6. Press "Connect" button
+
+If some error occurs, try some solution in [Troubleshooting](https://github.com/polygraphene/ALVR/wiki/Troubleshooting)
