@@ -26,3 +26,12 @@
 
 1. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
 2. Install apk via adb
+
+## Usage
+
+1. Launch ALVR.exe
+2. Press "Start Server" button or launch VR game
+3. SteamVR's small window will appear
+4. Launch ALVR Client in your headset
+5. IP Address of headset will appear in the server tab of ALVR.exe
+6. Press "Connect" button
