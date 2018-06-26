@@ -1,16 +1,18 @@
 Here you'll find a list of SteamVR games that have been tested with ALVR. It is also be possible to run Oculus Rift games through [Revive](https://github.com/LibreVR/Revive), and games tested with that setup will be indicated as such.
 
+For a list of possible VR games that can be played with a gamepad there is this category on steam: https://store.steampowered.com/search/?vrsupport=402,202
+
 | Game          | Genre | Type* | Tested with | Playable** | Notes |
 |:--------------|:----- |:------|:------------|:-----------|:------|
 | [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Looks great and is playable with a gamepad. The MotherVR mod is still in development. |
 | [Allumette](https://store.steampowered.com/app/460850/Allumette/) | Animation, Experience | SteamVR Free | Oculus Go | Yes | Requires only one click on the Oculus Go trigger, then plays a 20-min stop-motion style animation. |
 | [Anderson](https://store.steampowered.com/app/863220/Anderson/) | Adventure | SteamVR Free | Oculus Go | No | Looks good, but I could only look around. |
-| [Batman: Arkham VR]() | Puzzle | SteamVR | Gear VR | Yes | Works flawlessly with a gamepad on standing mode |
+| [Batman: Arkham VR](https://store.steampowered.com/app/502820/Batman_Arkham_VR/) | Puzzle | SteamVR | Gear VR | Yes | Works flawlessly with a gamepad on standing mode |
 | [Buzz Aldrin: Cycling Pathways to Mars](https://store.steampowered.com/app/608000/Buzz_Aldrin_Cycling_Pathways_to_Mars/) | Education, Experience | SteamVR Free | Oculus Go | Yes | Works flawlessly. |
 | [Colosse](https://store.steampowered.com/app/464540/Colosse/) | Animation | SteamVR Free | Oculus Go | Yes | Flawless. |
 | [Disc Golf VR](https://store.steampowered.com/app/856300/Disc_Golf_VR/) | Sports  | SteamVR Free | Oculus Go | No | Not very impressive. |
 | [Elite Dangerous](https://store.steampowered.com/app/359320/Elite_Dangerous/) | Space Flight Simulation/MMO | SteamVR | Oculus Go | Yes | Recommend configuring in-game keymap for HMD reset and configuring head height in SteamVR before playing in VR. Recommend using HOTAS for best controls. Low contrast, but 100% playable.
-| [Ghost of a Tale](https://store.steampowered.com/app/417290/Ghost_of_a_Tale/) | Stealth / Adventure | [Modded](https://github.com/Eusth/VRGIN.Template/releases/) | Oculus Go | Yes | Impressive, bit buggy. Hopefully the Unity VR mod will be improved further. Follow the instructions on the mod site and run the executable with --vr (starting from Steam didn't work for me). |
+| [Fallout 4 VR](https://store.steampowered.com/app/611660/Fallout_4_VR/) | RPG, Exploration | SteamVR | Gear VR | No | This doesn't work using a gamepad yet. They promised a patch supporting gamepad after release. | [Ghost of a Tale](https://store.steampowered.com/app/417290/Ghost_of_a_Tale/) | Stealth / Adventure | [Modded](https://github.com/Eusth/VRGIN.Template/releases/) | Oculus Go | Yes | Impressive, bit buggy. Hopefully the Unity VR mod will be improved further. Follow the instructions on the mod site and run the executable with --vr (starting from Steam didn't work for me). |
 | [Google Earth VR](https://store.steampowered.com/app/348250/Google_Earth_VR/) | Simulation | SteamVR Free | Oculus Go | Barely | Fairly impressive, but controls badly without VR controllers. |
 | [Hand Simulator](https://store.steampowered.com/app/657200/Hand_Simulator/) | Simulation? | SteamVR | Oculus Go | Yes | Played with KB/M, the HMD mainly serves as a viewer for the game, 100% functional.
 | [INVASION!](https://store.steampowered.com/app/503630/INVASION/) | Short Animation | SteamVR Free | Oculus Go | Yes | Short animation in 3D. Flawless and cute. |
@@ -25,7 +27,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It is 
 | [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | SteamVR Free | Oculus Go | No | Looks alright, but uncontrollable. |
 | [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual  | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | SteamVR Free | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
-| [Skyrim VR]() | RPG, Exploration  | SteamVR | Gear VR | Yes | Perfectly playable with a gamepad. One of the fewer full-length game experiences in VR. Totally worth it. |
+| [Skyrim VR](https://store.steampowered.com/app/611670/The_Elder_Scrolls_V_Skyrim_VR/) | RPG, Exploration  | SteamVR | Gear VR | Yes | Perfectly playable with a gamepad. One of the fewer full-length game experiences in VR. Totally worth it. |
 | [Subnautica]() | Simulation, Exploration  | SteamVR | Oculus Go | Yes | Absolutely gorgeous-looking game. Problem with gamepad spinning the view around, but this is fixable. Not entirely sure what fixed it, but try disabling controller and enabling fake base station in ALVR. Great game, this the absolute BEST ALVR experience for me so far, worth the money. |
 | [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/) | SImulation, Multiplayer, Online | SteamVR | Oculus Go | No | It runs, but controls are not functional. Can control mouse, but mouse pointer only shows on desktop screen. Can possibly still be controlled this way. Gamepad unresponsive. |
 | [VRChat](https://store.steampowered.com/app/438100/VRChat/) | Social | SteamVR Free | Oculus Go | Yes | Impressive, but trigger button of Oculus Go doesn't work well. Works well with keyboard and mouse, or Gamepad.
