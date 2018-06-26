@@ -22,7 +22,7 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It is 
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social / Free | SteamVR | Oculus Go | No | Uncontrollable. |
 | [Redout Demo](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | SteamVR Free | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
-| [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure / Free | SteamVR | Oculus Go | No | Looks alright, but uncontrollable. |
+| [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | SteamVR Free | Oculus Go | No | Looks alright, but uncontrollable. |
 | [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual  | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | SteamVR Free | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
 | [Skyrim VR]() | RPG, Exploration  | SteamVR | Gear VR | Yes | Perfectly playable with a gamepad. One of the fewer full-length game experiences in VR. Totally worth it. |
