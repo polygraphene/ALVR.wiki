@@ -152,6 +152,32 @@ alvr.controller_position[1] = alvr.input_controller_position[1] + offset[1]
 alvr.controller_position[2] = alvr.input_controller_position[2] + offset[2]
 ```
 
+### alvr.message: string
+
+Set on screen message in string. You must set empty string ("") to hide message.
+```
+import math, time
+
+global prev_back, mode, message_time
+
+if starting:
+  prev_back = False
+  mode = 0
+  message_time = 0.0
+
+if prev_back != alvr.input_buttons[alvr.InputId("back")]:
+  prev_back = alvr.input_buttons[alvr.InputId("back")]
+  if alvr.input_buttons[alvr.InputId("back")]:
+    mode = (mode + 1) % 3
+    # show messageo on display
+    alvr.message = "mode " + str(mode)
+    message_time = time.time()
+
+if time.time() - message_time > 2:
+  # hide message after 2 seconds
+  alvr.message = ""
+```
+
 ## No meaning variables
 
 ### alvr.trigger_left, alvr.trigger_right: float
