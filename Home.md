@@ -10,4 +10,5 @@
 * [How to Stream Oculus Rift Games through ALVR](https://github.com/polygraphene/ALVR/wiki/How-to-Stream-Oculus-Rift-Games-through-ALVR)
 
 # FreePIE
-
+* [FreePIE Integration](https://github.com/polygraphene/ALVR/wiki/FreePIE-Integration)
+* [FreePIE Reference](https://github.com/polygraphene/ALVR/wiki/FreePIE-Reference)
