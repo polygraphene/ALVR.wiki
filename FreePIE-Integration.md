@@ -5,6 +5,10 @@
 - Open sample*.py on freepie-samples or open your script.
 - Run
 
+## Reference
+
+[FreePIE Reference](https://github.com/polygraphene/ALVR/wiki/FreePIE-Reference)
+
 ## Samples
 
 ### sample1.py
