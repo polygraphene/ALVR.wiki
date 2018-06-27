@@ -11,7 +11,11 @@
 
 ## Got "A key component of Steam VR isn't working properly" error
 
-#### 1. Check if the graphic driver is updated
+#### 1. Check if the graphic driver is updated - Download from Geforce Experience and not Windows Update
+
+#### 2. Try disabling sound from ALVR
+
+#### 3. Check that your GPU does support NVENC
 
 ## Experience packet loss. (i.e. Got some visual artifacts or broken video frame.)
 
