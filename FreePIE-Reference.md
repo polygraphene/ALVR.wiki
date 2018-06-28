@@ -88,19 +88,19 @@ alvr.trigger = 1.0 if alvr.buttons[alvr.Id("trigger")] else 0.0
 
 ### alvr.input_head_orientation: float array (yaw,pitch,roll)
 
-Get head orientation in yaw,pitch,roll.
+Get head orientation in yaw,pitch,roll. The unit is radian.
 
 ### alvr.input_controller_orientation: float array (yaw,pitch,roll)
 
-Get controller orientation in yaw,pitch,roll.
+Get controller orientation in yaw,pitch,roll. The unit is radian.
 
 ### alvr.input_head_position: float array (x,y,z)
 
-Get head position in x,y,z.
+Get head position in x,y,z. The unit is meters.
 
 ### alvr.input_controller_position: float array (x,y,z)
 
-Get controller position in x,y,z.
+Get controller position in x,y,z. The unit is meters.
 
 ### alvr.override_head_orientation, override_controller_orientation, override_head_position, override_controller_position: boolean
 
@@ -108,19 +108,19 @@ Set if you pass tracking data to games.
 
 ### alvr.head_orientation: float array (yaw,pitch,roll)
 
-Send head orientation to games. It is used only if alvr.override_head_orientation is True. You may lose smooth head tracking by setting this variable.
+Send head orientation to games. The unit is radian. It is used only if alvr.override_head_orientation is True. You may lose smooth head tracking by setting this variable. 
 
 ### alvr.controller_orientation: float array (yaw,pitch,roll)
 
-Send head orientation to games. It is used only if alvr.override_controller_orientation is True.
+Send head orientation to games. The unit is radian. It is used only if alvr.override_controller_orientation is True.
 
 ### alvr.head_position: float array (x,y,z)
 
-Send head position to games. It is used only if alvr.override_head_position is True.
+Send head position to games. The unit is meters. It is used only if alvr.override_head_position is True.
 
 ### alvr.controller_position: float array (x,y,z)
 
-Send controller position to games. It is used only if alvr.override_controller_position is True.
+Send controller position to games. The unit is meters. It is used only if alvr.override_controller_position is True.
 
 ```
 global offset
