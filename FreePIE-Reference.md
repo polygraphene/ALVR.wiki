@@ -13,21 +13,31 @@ alvr.input_buttons[alvr.InputId("back")] # True if back is pressed.
 ```
 Available buttons: "trackpad_click", "trackpad_touch", "trigger", "back"
 
-### alvr.buttons: boolean array
+### alvr.two_controllers: boolean
 
-Set button state in array of boolean values. You can send button state to games by this variable. Please use alvr.Id function to get button index.
+Set True if you use second controller. You can't remove second controller after setting True.
+
 ```
-# Click trackpad by keyboard.
-alvr.buttons[alvr.Id("trackpad_click")] = keyboard.getKeyDown(Key.C)
-alvr.buttons[alvr.Id("trackpad_touch")] = keyboard.getKeyDown(Key.C)
-alvr.buttons[alvr.Id("application_menu")] = keyboard.getKeyDown(Key.X)
+if starting:
+  alvr.two_controllers = True
+```
+
+### alvr.buttons[controller][button index]: boolean 2-dimension array
+
+Set button state in array of boolean values. You can send button state to games by this variable. Please use alvr.Id function to get button index. Specify controller id to first dimension.
+```
+# Click first controller trackpad by keyboard.
+controller = 0 # first controller
+alvr.buttons[controller][alvr.Id("trackpad_click")] = keyboard.getKeyDown(Key.C)
+alvr.buttons[controller][alvr.Id("trackpad_touch")] = keyboard.getKeyDown(Key.C)
+alvr.buttons[controller][alvr.Id("application_menu")] = keyboard.getKeyDown(Key.X)
 ```
 
 ```
 # Note that "trigger" event is not detected unless set alvr.trigger value.
-alvr.buttons[alvr.Id("trigger")] = alvr.buttons[alvr.Id("trigger")] or alvr.input_buttons[alvr.InputId("trigger")]
+alvr.buttons[0][alvr.Id("trigger")] = alvr.buttons[0][alvr.Id("trigger")] or alvr.input_buttons[alvr.InputId("trigger")]
 # You need to set trigger value correctly to get trigger click work
-alvr.trigger = 1.0 if alvr.buttons[alvr.Id("trigger")] else 0.0
+alvr.trigger[0] = 1.0 if alvr.buttons[0][alvr.Id("trigger")] else 0.0
 ```
 Available buttons: "system", "application_menu", "grip"
                 , "dpad_left", "dpad_up", "dpad_right", "dpad_down"
@@ -58,30 +68,31 @@ Get trackpad x,y position. Each coordinates are from -1.0 to 1.0.
         alvr.buttons[alvr.Id("application_menu")] = True
 ```
 
-### alvr.trackpad: float array (2-elements)
+### alvr.trackpad[controller][axis]: float 2-dimension array (2-elements)
 
-Set trackpad x,y position. Each coordinates are from -1.0 to 1.0.
+Set trackpad x,y position. Each coordinates are from -1.0 to 1.0. First dimension is controller id.
 
 ```
 # Press "Left" on trackpad
 if keyboard.getKeyDown(Key.LeftArrow):
-  alvr.buttons[alvr.Id("trackpad_click")] = keyboard.getKeyDown(Key.C)
-  alvr.buttons[alvr.Id("trackpad_touch")] = keyboard.getKeyDown(Key.C)
-  alvr.trackpad[0] = -1.0
-  alvr.trackpad[1] = 0.0
+  alvr.buttons[0][alvr.Id("trackpad_click")] = keyboard.getKeyDown(Key.C)
+  alvr.buttons[0][alvr.Id("trackpad_touch")] = keyboard.getKeyDown(Key.C)
+  alvr.trackpad[0][0] = -1.0
+  alvr.trackpad[0][1] = 0.0
 ```
 ```
 # Passthrough
-alvr.trackpad[0] = alvr.input_trackpad[0]
-alvr.trackpad[1] = alvr.input_trackpad[1]
+alvr.trackpad[0][0] = alvr.input_trackpad[0]
+alvr.trackpad[0][1] = alvr.input_trackpad[1]
 ```
 
-### alvr.trigger: float
+### alvr.trigger[controller]: float array
 
 Set the trigger value in float. from 0.0 to 1.0.
 ```
 # You need to set trigger value correctly to get trigger click work
-alvr.trigger = 1.0 if alvr.buttons[alvr.Id("trigger")] else 0.0
+alvr.trigger[0] = 1.0 if alvr.buttons[0][alvr.Id("trigger")] else 0.0
+alvr.trigger[1] = 1.0 if alvr.buttons[1][alvr.Id("trigger")] else 0.0
 ```
 
 ## Tracking data
@@ -106,21 +117,21 @@ Get controller position in x,y,z. The unit is meters.
 
 Set if you pass tracking data to games.
 
-### alvr.head_orientation: float array (yaw,pitch,roll)
+### alvr.head_orientation[axis]: float array (yaw,pitch,roll)
 
 Send head orientation to games. The unit is radian. It is used only if alvr.override_head_orientation is True. You may lose smooth head tracking by setting this variable. 
 
-### alvr.controller_orientation: float array (yaw,pitch,roll)
+### alvr.controller_orientation[controller][axis]: float array (yaw,pitch,roll)
 
-Send head orientation to games. The unit is radian. It is used only if alvr.override_controller_orientation is True.
+Send head orientation to games. The unit is radian. It is used only if alvr.override_controller_orientation is True for first controller. The values for second controller is always used. First dimension is controller id.
 
-### alvr.head_position: float array (x,y,z)
+### alvr.head_position[axis]: float array (x,y,z)
 
 Send head position to games. The unit is meters. It is used only if alvr.override_head_position is True.
 
-### alvr.controller_position: float array (x,y,z)
+### alvr.controller_position[controller][axis]: float 2-dimension array (x,y,z)
 
-Send controller position to games. The unit is meters. It is used only if alvr.override_controller_position is True.
+Send controller position to games. The unit is meters. It is used only if alvr.override_controller_position is True for first controller. The values for second controller is always used. First dimension is controller id.
 
 ```
 global offset
@@ -145,11 +156,12 @@ alvr.head_position[0] = alvr.input_head_position[0] + offset[0]
 alvr.head_position[1] = alvr.input_head_position[1] + offset[1]
 alvr.head_position[2] = alvr.input_head_position[2] + offset[2]
 
+# This is needed only for first controller
 alvr.override_controller_position = True
 
-alvr.controller_position[0] = alvr.input_controller_position[0] + offset[0]
-alvr.controller_position[1] = alvr.input_controller_position[1] + offset[1]
-alvr.controller_position[2] = alvr.input_controller_position[2] + offset[2]
+alvr.controller_position[0][0] = alvr.input_controller_position[0] + offset[0]
+alvr.controller_position[0][1] = alvr.input_controller_position[1] + offset[1]
+alvr.controller_position[0][2] = alvr.input_controller_position[2] + offset[2]
 ```
 
 ### alvr.message: string
