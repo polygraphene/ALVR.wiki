@@ -39,7 +39,7 @@ ALVR works by using the NVENC encoder of newer Nvidia graphic cards. If you want
 - If you can use adb, run `adb shell ping -c 5 (IP Address of PC)` then check success of ping
 - Use a tool like [iperf](https://iperf.fr) to test your local wireless bandwidth, especially UDP.
 
-# You see a horizontal blue/green/white line right in the middle of your view.
+## You see a horizontal blue/green/white line right in the middle of your view.
 Do steam room setup and enter your height using your keyboard. That line is the safety zone indicator and steam places your head right on the floor if you don't set it up correctly.
 
 ## Submitting Bug Reports and Getting Help
