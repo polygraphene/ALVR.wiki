@@ -1,3 +1,7 @@
+## General troubleshooting: Try moonlight before.
+
+ALVR works by using the NVENC encoder of newer Nvidia graphic cards. If you want to make sure your network is sufficient and that your GFX will work then try Moonlight (https://play.google.com/store/apps/details?id=com.limelight&hl=en) beforehand. You can test both your network and your gfx's capabilities with Moonlight before trying to troubleshoot ALVR. It uses the same technology.
+
 ## Got a gray "Server is down" message after start server.
 
 #### 1. Check the requirements
