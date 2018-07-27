@@ -2,6 +2,7 @@
 
 - Copy ALVRFreePIE.dll to C:\Program Files (x86)\FreePIE\plugins
 - Launch FreePIE
+    - If FreePIE window does not come up, unblock file from property of ALVRFreePIE.dll
 - Open sample*.py on freepie-samples or open your script.
 - Run
 
