@@ -11,7 +11,7 @@
 6. Headset name will appear in the server tab of ALVR.exe
 ![Client](https://github.com/polygraphene/ALVR/wiki/installation/select-device.png)
 7. Press "Connect" button
-8. (First use only) If you asked to run room setup, launch room setup and select "STANDING ONLY".
+8. (First use only) If you asked to run room setup, launch room setup and select "STANDING ONLY". And then put 150 cm (or whatever you like), when you asked the height and complete setup.
 ![Room Setup 1](https://raw.githubusercontent.com/wiki/polygraphene/ALVR/installation/room-setup-1.png)
 ![Room Setup 2](https://raw.githubusercontent.com/wiki/polygraphene/ALVR/installation/room-setup-2.png)
 
