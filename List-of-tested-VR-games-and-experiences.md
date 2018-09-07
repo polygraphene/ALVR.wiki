@@ -25,6 +25,7 @@ For a list of possible VR games that can be played with a gamepad there is this 
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | SteamVR Free | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social / Free | SteamVR | Oculus Go | No | Uncontrollable. |
 | [Redout Demo](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | SteamVR Free | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
+| [Rez Infinite](https://store.steampowered.com/app/636450/Rez_Infinite/) | Musical Rail Shooter | SteamVR | Gear VR | Yes | Aim by looking. Fire and navigate menus with gamepad, mouse or keyboard |
 | [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
 | [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | SteamVR Free | Oculus Go | No | Looks alright, but uncontrollable. |
 | [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual  | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
