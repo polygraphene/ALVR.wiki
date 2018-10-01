@@ -38,7 +38,7 @@ For a list of possible VR games that can be played with a gamepad there is this 
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | SteamVR Free | Oculus Go | Yes | Very fun experience, but very short.
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | SteamVR Free | Oculus Go | Yes | Looks good, controls well with gamepad. |
 | X-Plane 11 | Simulation | SteamVR Free | Oculus Go | Yes | Runs like shit, same as in a rift/vive headset. You can assign controller buttons just like you would your joystick/yoke.  |
-| DCS | Simulation | Steam | Oculus Go | Yes | mouse can be activated ingame and gamecontroller through steam works fine  |
+| DCS | Simulation | SteamVR | Oculus Go | Yes | mouse can be activated ingame and gamecontroller through steam works fine  |
 
 &ast; Type indicates if the game supports VR natively (through SteamVR or Rift) or needs something else, like a mod, to work
 
