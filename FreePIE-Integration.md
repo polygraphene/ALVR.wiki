@@ -10,6 +10,10 @@
 
 [FreePIE Reference](https://github.com/polygraphene/ALVR/wiki/FreePIE-Reference)
 
+## Scripts
+
+Find some ready to use scripts at [ALVR_FreePIE_scripts](https://github.com/TyborAUT/ALVR_FreePIE_scripts).
+
 ## Samples
 
 ### sample1.py
