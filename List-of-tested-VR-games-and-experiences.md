@@ -2,6 +2,9 @@ Here you'll find a list of SteamVR games that have been tested with ALVR. It is 
 
 For a list of possible VR games that can be played with a gamepad there is this category on steam: https://store.steampowered.com/search/?vrsupport=402,202
 
+To play VR games with 2 virtual controllers you should at least have one PS Move controller available:
+https://github.com/TyborAUT/ALVR_FreePIE_scripts/wiki/Oculus-Go-with-Go-Controller-and-PSMove
+
 | Game          | Genre | Type* | Tested with | Playable** | Notes |
 |:--------------|:----- |:------|:------------|:-----------|:------|
 | [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Looks great and is playable with a gamepad. The MotherVR mod is still in development. |
