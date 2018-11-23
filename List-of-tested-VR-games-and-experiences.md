@@ -45,6 +45,8 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [War Thunder](https://store.steampowered.com/app/236390/War_Thunder/) | War, Simulation | SteamVR Free | Oculus Go | Yes | Looks good, controls well with gamepad. |
 | X-Plane 11 | Simulation | SteamVR Free | Oculus Go | Yes | Runs like shit, same as in a rift/vive headset. You can assign controller buttons just like you would your joystick/yoke.  |
 | DCS | Simulation | SteamVR | Oculus Go | Yes | mouse can be activated ingame and gamecontroller through steam works fine  |
+| Shadow Of the Tomb raider | adventure| SteamVR | Oculus Go | Yes | bigscreen works fine very immersive sbs game recommended highend system and 5ghz needed  |
+| project cars 2 | Simulation | SteamVR | Oculus Go | Yes | works good formula 1 super immersive works fine  |
 
 &ast; Type indicates if the game supports VR natively (through SteamVR or Rift) or needs something else, like a mod, to work
 
