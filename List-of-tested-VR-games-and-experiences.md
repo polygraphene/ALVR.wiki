@@ -29,9 +29,10 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [Lucky's Tale](https://www.oculus.com/experiences/rift/909129545868758/) | Platformer | Oculus Home Revive Free | ? | Yes | 100% Working, tested with Xbox One Controller.
 | [Poly Runner VR](https://store.steampowered.com/app/462910/Poly_Runner_VR/) | Arcade/Infinite Runner | SteamVR Free | Oculus Go | Yes | 'Tilt' and 'Look' Control Schemes work flawlessly. 'Gamepad' control scheme is constantly holding analog stick to the left. Tested with Xbox One Controller.
 | [Project Cars](https://store.steampowered.com/app/234630/Project_CARS/) | Racing Simulation | SteamVR | Oculus Go | Yes | May need to configure HMD reset through 'Virtual Reality' in-game settings. Tested with Xbox One Controller.
+| [Race The Sun](https://store.steampowered.com/app/253030/Race_The_Sun/) | Futuristic, Runner | SteamVR | Oculus Go | Yes | Works perfect. Playable with keyboard or gamepad. Includes level editor|
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | SteamVR Free | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social / Free | SteamVR | Oculus Go | No | Uncontrollable. |
-| [Redout Demo](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | SteamVR Free | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
+| [Redout: Enhanced Edition](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Rez Infinite](https://store.steampowered.com/app/636450/Rez_Infinite/) | Musical Rail Shooter | SteamVR | Gear VR | Yes | Aim by looking. Fire and navigate menus with gamepad, mouse or keyboard |
 | [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
 | [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | SteamVR Free | Oculus Go | No | Looks alright, but uncontrollable. |
