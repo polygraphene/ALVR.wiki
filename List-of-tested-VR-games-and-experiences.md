@@ -17,7 +17,7 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [Cave Digger](https://store.steampowered.com/app/844380/Cave_Digger/) | Casual, Action | SteamVR Free | Oculus Go | Yes | Needs 2 controllers. |
 | [Colosse](https://store.steampowered.com/app/464540/Colosse/) | Animation | SteamVR Free | Oculus Go | Yes | Flawless. |
 | [Disc Golf VR](https://store.steampowered.com/app/856300/Disc_Golf_VR/) | Sports  | SteamVR Free | Oculus Go | No | Not very impressive. |
-| [Distance](https://store.steampowered.com/app/233610/Distance/) | Futuristic, Cars | SteamVR | Oculus Go | Yes | Looks great. Playable with keyboard or gamepad (better with the latter). Includes level editor and Steam Workshop support|
+| [Distance](https://store.steampowered.com/app/233610/Distance/) | Futuristic, Cars | SteamVR | Oculus Go | Yes | Looks great. Playable with keyboard or gamepad (better with the latter). Includes level editor and Steam Workshop support.|
 | [DooM (1993)](https://github.com/cmbruns/gz3doom/releases) | FPS | [Modded](https://github.com/cmbruns/gz3doom/releases) | Oculus Go | Yes | Requires a DooM wad file. Shareware version freely available. |
 | [Elite Dangerous](https://store.steampowered.com/app/359320/Elite_Dangerous/) | Space Flight Simulation/MMO | SteamVR | Oculus Go | Yes | Recommend configuring in-game keymap for HMD reset and configuring head height in SteamVR before playing in VR. Recommend using HOTAS for best controls. Low contrast, but 100% playable.
 | [Electronauts](https://store.steampowered.com/app/691160/Electronauts/) | DJ / Mix Music | SteamVR | Oculus Go | Yes | 100% playable with just one hand, but you need to use FreePie in order to use Free Flight mode to reach all the things available to mix the songs.
