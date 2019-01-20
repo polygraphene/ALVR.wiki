@@ -29,6 +29,7 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [INVASION!](https://store.steampowered.com/app/503630/INVASION/) | Short Animation | SteamVR Free | Oculus Go | Yes | Short animation in 3D. Flawless and cute. |
 | [Larkin building by Frank Lloyd Wright](https://store.steampowered.com/app/814700/Larkin_building_by_Frank_Lloyd_Wright/) | Simulation / Casual | SteamVR Free | Oculus Go | Barely | Can warp around with Oculus Go controller. |
 | [Lucky's Tale](https://www.oculus.com/experiences/rift/909129545868758/) | Platformer | Oculus Home Revive Free | ? | Yes | 100% Working, tested with Xbox One Controller.
+| [Obduction](https://store.steampowered.com/app/306760/Obduction/) | Puzzles | SteamVR | Oculus Go | Yes | Works perfectly. Playable with keyboard or gamepad.|
 | [Poly Runner VR](https://store.steampowered.com/app/462910/Poly_Runner_VR/) | Arcade/Infinite Runner | SteamVR Free | Oculus Go | Yes | 'Tilt' and 'Look' Control Schemes work flawlessly. 'Gamepad' control scheme is constantly holding analog stick to the left. Tested with Xbox One Controller.
 | [Project Cars](https://store.steampowered.com/app/234630/Project_CARS/) | Racing Simulation | SteamVR | Oculus Go | Yes | May need to configure HMD reset through 'Virtual Reality' in-game settings. Tested with Xbox One Controller.
 | [Race The Sun](https://store.steampowered.com/app/253030/Race_The_Sun/) | Futuristic, Runner | SteamVR | Oculus Go | Yes | Works perfectly. Playable with keyboard or gamepad. Includes level editor and Steam Workshop support.|
