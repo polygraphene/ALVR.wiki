@@ -54,6 +54,7 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | DCS | Simulation | SteamVR | Oculus Go | Yes | mouse can be activated ingame and gamecontroller through steam works fine  |
 | Shadow Of the Tomb raider | adventure| SteamVR | Oculus Go | Yes | bigscreen works fine very immersive sbs game recommended highend system and 5ghz needed  |
 | project cars 2 | Simulation | SteamVR | Oculus Go | Yes | works good formula 1 super immersive works fine  |
+| Bigscreen | VRplatform | SteamVR | Oculus Go | Yes | Bigscreen streaming movies/desktop/games/community through ALVR is recommended procedure *note for streaming video to headset SKYBOX is optimal(its own server no alvr) in ALVR: 5ghz/40+mbps max buffer and high resolution are known to work flawless with bigscreen.  Bigscreen is the most advanced virtual reality surroundings currently available for ALVR and delivers functional productivity as well (workplace)   |
 
 &ast; Type indicates if the game supports VR natively (through SteamVR or Rift) or needs something else, like a mod, to work
 
