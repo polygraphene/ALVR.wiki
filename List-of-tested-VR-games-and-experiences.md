@@ -7,6 +7,7 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 
 | Game          | Genre | Type* | Tested with | Playable** | Notes |
 |:--------------|:----- |:------|:------------|:-----------|:------|
+| [ADR1FT](https://store.steampowered.com/app/300060/ADR1FT/) | Sci-fi / Exploration| [SteamVR] | Oculus Go | Yes | Works but may induce motion sickness due to inertia. Playable with keyboard or gamepad. |
 | [Alien: Isolation](https://store.steampowered.com/agecheck/app/214490/) | Sci-fi / Horror | [Modded](https://github.com/Nibre/MotherVR/releases/) | Oculus Go | Yes | Looks great. Playable with keyboard or gamepad. The MotherVR mod is still in development. |
 | [Allumette](https://store.steampowered.com/app/460850/Allumette/) | Animation, Experience | SteamVR Free | Oculus Go | Yes | Requires only one click on the Oculus Go trigger, then plays a 20-min stop-motion style animation. |
 | [Anderson](https://store.steampowered.com/app/863220/Anderson/) | Adventure | SteamVR Free | Oculus Go | No | Looks good, but I could only look around. |
