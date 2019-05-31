@@ -1,5 +1,6 @@
 ## Usage
 
+- Install [FreePIE](https://andersmalmgren.github.io/FreePIE/)
 - Copy ALVRFreePIE.dll to C:\Program Files (x86)\FreePIE\plugins
 - Launch FreePIE
     - If FreePIE window does not come up, unblock file from property of ALVRFreePIE.dll
