@@ -22,6 +22,10 @@
 8. Put command: `adb install (apk path)` on command prompt
 9. Put your headset and open "Unknown Sources" tab
 
+- Update apk
+1. Download apk
+2. Put command: `adb install -r (apk path)` on command prompt
+
 ### For GearVR / Oculus Go: From Oculus Store
 - You can download ALVR Client from Oculus Store with key.
 - Open [the key distribution page](https://alvr-dist.appspot.com/) on your smartphone and follow the instruction.
