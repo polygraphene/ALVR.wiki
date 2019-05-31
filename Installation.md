@@ -3,14 +3,26 @@
 ### Install ALVR server for PC
 
 1. Install SteamVR
-2. Install vc\_redist.x64.exe from [here](https://go.microsoft.com/fwlink/?LinkId=746572)
-3. Download the zip from [Releases](https://github.com/polygraphene/ALVR/releases)
-4. Extract the zip to any folder
+3. Download the installer from [Releases](https://github.com/polygraphene/ALVR/releases)
+4. Run the installer
 5. Launch ALVR.exe
 
 ### Install ALVR client for headset
 
-### From Oculus Store
+### For Oculus Quest: Install from apk
+
+- Detailed introductions. [UploadVR](https://uploadvr.com/how-to-sideload-apps-oculus-go/)
+1. Open [Oculus Dashboard](https://dashboard.oculus.com/)
+2. Login and Create Organization
+3. Enable developer option from Oculus app
+4. Install [adb driver](https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/) for your PC
+5. Install [Android platform tools](https://developer.android.com/studio/releases/platform-tools)
+6. Extract platform-tools and open command prompt on extracted directory
+7. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
+8. Put command: `adb install (apk path)` on command prompt
+9. Put your headset and open "Unknown Sources" tab
+
+### For GearVR / Oculus Go: From Oculus Store
 - You can download ALVR Client from Oculus Store with key.
 - Open [the key distribution page](https://alvr-dist.appspot.com/) on your smartphone and follow the instruction.
 
