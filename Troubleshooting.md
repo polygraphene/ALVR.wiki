@@ -32,12 +32,20 @@ ALVR works by using the NVENC encoder of newer Nvidia graphic cards. If you want
 
 ## IP Address is not displayed on ALVR.exe
 
-#### 1. It maybe a network issue
+### 1. You need to debug network issue
 
 - Confirm that the headset and PC are connected in the same LAN
-- Check the firewall settings (Permit UDP/9944 port)
+- Check the firewall settings (Permit UDP/9944 and UDP/9943 port)
+    - Alternatively, you can run `C:\Program Files\ALVR\add_firewall_rules.bat` as administrator.
+- Run `ping (IP Address of your headset)` on command prompt to check connectivity.
 - If you can use adb, run `adb shell ping -c 5 (IP Address of PC)` then check success of ping
 - Use a tool like [iperf](https://iperf.fr) to test your local wireless bandwidth, especially UDP.
+
+#### Use [Wireshark](https://www.wireshark.org/) to check if you correctly receive packet from client. 
+- Open Wireshark while client shows loading scene.
+- Capture packets and apply filter `udp.dstport == 9944` (or `udp.dstport == 9943`)
+- You will see the packet like following:
+- ![Wireshark packets](https://user-images.githubusercontent.com/2751376/41591277-382d6b1e-73f4-11e8-85e6-7a7e890d3e98.png)
 
 ## You see a horizontal blue/green/white line right in the middle of your view.
 Do steam room setup and enter your height using your keyboard. That line is the safety zone indicator and steam places your head right on the floor if you don't set it up correctly.
