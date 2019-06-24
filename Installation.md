@@ -15,12 +15,13 @@
 1. Open [Oculus Dashboard](https://dashboard.oculus.com/)
 2. Login and Create Organization
 3. Enable developer option from Oculus app
-4. Install [adb driver](https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/) for your PC
-5. Install [Android platform tools](https://developer.android.com/studio/releases/platform-tools)
-6. Extract platform-tools and open command prompt on extracted directory
-7. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
-8. Put command: `adb install (apk path)` on command prompt
-9. Put your headset and open "Unknown Sources" tab
+4. Connect an USB / USB-C cable between computer and headset
+5. Install [adb driver](https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/) for your PC
+6. Install [Android platform tools](https://developer.android.com/studio/releases/platform-tools)
+7. Extract platform-tools and open command prompt on extracted directory
+8. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
+9. Put command: `adb install (apk path)` on command prompt
+10. Put your headset and open "Unknown Sources" tab
 
 - Update apk
 1. Download apk
