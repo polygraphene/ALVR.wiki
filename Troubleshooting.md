@@ -2,6 +2,10 @@
 
 ALVR works by using the NVENC encoder of newer Nvidia graphic cards. If you want to make sure your network is sufficient and that your GFX will work then try Moonlight (https://play.google.com/store/apps/details?id=com.limelight&hl=en) beforehand. You can test both your network and your gfx's capabilities with Moonlight before trying to troubleshoot ALVR. It uses the same technology.
 
+## Got the error: "Failed to initialize CEncoder. All VideoEncoder are not available. ..."
+
+Try to switch `Codec` or to lower the `Resolution` in the `Video` tab. If it does not work that means your GPU is too old to support the codecs for ALVR. AMD GPU support is experimental. It has been reported that AMD Radeon R9 390 works only for resolution 75% and below.
+
 ## Got a gray "Server is down" message after start server.
 
 #### 1. Check the requirements
