@@ -40,13 +40,15 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [Rez Infinite](https://store.steampowered.com/app/636450/Rez_Infinite/) | Musical Rail Shooter | SteamVR | Gear VR | Yes | Aim by looking. Fire and navigate menus with gamepad, mouse or keyboard |
 | [Rise of the Tomb Raider](https://store.steampowered.com/app/391220/Rise_of_the_Tomb_Raider/) | Action / Adventure | SteamVR | Oculus Go | Barely | Look good, controls badly. This is an extra VR chapter for the game, not the full game in VR. |
 | [Runetech](https://store.steampowered.com/app/857890/RuneTech/) | Action / Adventure | SteamVR Free | Oculus Go | No | Looks alright, but uncontrollable. |
+| Scanner Sombre | Exploration | SteamVR | Oculus Quest | No | Controls unresponsive.
 | [SEGA Mega Drive and Genesis Classics](https://store.steampowered.com/app/34270/) | Retro, Casual  | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
 | [Senza Peso](https://store.steampowered.com/app/496190/Senza_Peso/) | Animation, Experience | SteamVR Free | Oculus Go | Yes | Short animated experience with no interaction. Flawless. |
 | [Skyrim VR](https://store.steampowered.com/app/611670/The_Elder_Scrolls_V_Skyrim_VR/) | RPG, Exploration  | SteamVR | Gear VR | Yes | Perfectly playable with a gamepad. One of the fewer full-length game experiences in VR. Totally worth it. |
 | [Star Wars: Droid Repair Bay](https://store.steampowered.com/app/726910/Star_Wars_Droid_Repair_Bay/) | Casual, Experience  | SteamVR Free | Oculus Go | Yes | Nice experience for fans. Playable with 2 controllers. |
 | [Subnautica](https://store.steampowered.com/app/264710/Subnautica/) | Simulation, Exploration  | SteamVR | Oculus Go | Yes | Absolutely gorgeous-looking game. Problem with the view spinning around can be solved by swiping on the Oculus Go controller's touchpad. Great game, this the absolute BEST ALVR experience for me so far, worth the money. |
 | [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/) | Simulation, Multiplayer, Online | SteamVR | Oculus Go | No | It runs, but controls are not functional. Can control mouse, but mouse pointer only shows on desktop screen. Can possibly still be controlled this way. Gamepad unresponsive. |
-| The Bond | non-game, experience | SteamVr | Oculus Go | Yes | Works flawlessly.
+| Tetris Effect | Puzzle | SteamVR | Oculus Quest | Yes | VR controllers work on menus, but not in game. Works flawlessly otherwise.
+| The Bond | non-game, experience | SteamVR | Oculus Go | Yes | Works flawlessly.
 | [VRChat](https://store.steampowered.com/app/438100/VRChat/) | Social | SteamVR Free | Oculus Go | Yes | Impressive, but trigger button of Oculus Go doesn't work well. Works well with keyboard and mouse, or Gamepad.
 | [VR Flush](https://store.steampowered.com/app/866540/VR_Flush/) | Indie, Experience | SteamVR Free | Oculus Go | Yes | You sit on a toilet and get captured by aliens! :-D |
 | [War Robots VR: The Skirmish](https://store.steampowered.com/app/672640/War_Robots_VR_The_Skirmish/) | Action, Robots | SteamVR Free | Oculus Go | Yes | Very fun experience, but very short.
