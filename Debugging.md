@@ -20,3 +20,11 @@ You can use following log files for debugging.
 1. Connect your headset to PC with USB cable
 2. Open Command Prompt
 3. Put `adb logcat -d > logcat.txt`
+
+## How to debug vrserver on Visual Studio
+ Reference: https://steamcommunity.com/app/358720/discussions/0/133256689833474727/
+1. Open project property of alvr_server project.
+2. Change `Command` parameter to `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64\vrserver.exe` in `Debugging` configuration.
+3. Set `Command Arguments` to `--keepalive` or `--keepalive --earlyload`
+4. Set alvr_server project as startup projcet.
+5. Start debug.
