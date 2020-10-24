@@ -35,6 +35,7 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [Poly Runner VR](https://store.steampowered.com/app/462910/Poly_Runner_VR/) | Arcade/Infinite Runner | SteamVR Free | Oculus Go | Yes | 'Tilt' and 'Look' Control Schemes work flawlessly. 'Gamepad' control scheme is constantly holding analog stick to the left. Tested with Xbox One Controller.
 | [Project Cars](https://store.steampowered.com/app/234630/Project_CARS/) | Racing Simulation | SteamVR | Oculus Go | Yes | May need to configure HMD reset through 'Virtual Reality' in-game settings. Tested with Xbox One Controller.
 | [Race The Sun](https://store.steampowered.com/app/253030/Race_The_Sun/) | Futuristic, Runner | SteamVR | Oculus Go | Yes | Works perfectly. Playable with keyboard or gamepad. Includes level editor and Steam Workshop support.|
+| [RealFlight 9.5](https://store.steampowered.com/app/1070820/RealFlight_95/) | Simulation | SteamVR | Oculus Go | Yes | Tested and working with Taranis QX7 in USB gamepad mode. |
 | [Realities](https://store.steampowered.com/app/452710/Realities/) | Simulation, Experience | SteamVR Free | Oculus Go | Somewhat | Can warp around with Oculus Go controller. |
 | [Rec Room](https://store.steampowered.com/app/471710/Rec_Room/) | Social / Free | SteamVR | Oculus Go | No | Uncontrollable. |
 | [Redout: Enhanced Edition](https://store.steampowered.com/app/517710/Redout_Enhanced_Edition/) | Futuristic, Cars, Casual | SteamVR | Oculus Go | Yes | Works perfectly and controls well with a Gamepad |
