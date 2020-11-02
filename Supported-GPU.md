@@ -15,3 +15,4 @@
 - Geforce GTX 1070
 - Radeon RX 480
 - Radeon RX 580
+- GeForce RTX 2070
