@@ -17,6 +17,7 @@ To play VR games with 2 virtual controllers you should at least have one PS Move
 | [Buzz Aldrin: Cycling Pathways to Mars](https://store.steampowered.com/app/608000/Buzz_Aldrin_Cycling_Pathways_to_Mars/) | Education, Experience | SteamVR Free | Oculus Go | Yes | Works flawlessly. |
 | [Cave Digger](https://store.steampowered.com/app/844380/Cave_Digger/) | Casual, Action | SteamVR Free | Oculus Go | Yes | Needs 2 controllers. |
 | [Colosse](https://store.steampowered.com/app/464540/Colosse/) | Animation | SteamVR Free | Oculus Go | Yes | Flawless. |
+| [DiRT Rally 2.0](https://store.steampowered.com/app/690790/DiRT_Rally_20/) | Sports, Racing| SteamVR | Oculus Go | Yes | Make sure to have video resolution scale set to at least 100% or the UI menu navigation will be too small. VR environment doesn't begin until you actually start a race |
 | [Disc Golf VR](https://store.steampowered.com/app/856300/Disc_Golf_VR/) | Sports  | SteamVR Free | Oculus Go | No | Not very impressive. |
 | [Distance](https://store.steampowered.com/app/233610/Distance/) | Sci-fi, Racing | SteamVR | Oculus Go | Yes | Looks great. Playable with keyboard or gamepad (better with the latter). Includes level editor and Steam Workshop support.|
 | [DooM (1993)](https://github.com/cmbruns/gz3doom/releases) | FPS | [Modded](https://github.com/cmbruns/gz3doom/releases) | Oculus Go | Yes | Requires a DooM wad file. Shareware version freely available. |
