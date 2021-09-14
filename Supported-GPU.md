@@ -12,6 +12,7 @@
 - (maybe)Rx200 and older are not supported
 
 # Tested GPUs
+- Geforce GTX 1060
 - Geforce GTX 1070
 - Radeon RX 480
 - Radeon RX 580
