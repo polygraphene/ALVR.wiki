@@ -3,7 +3,7 @@
 ### Install ALVR server for PC
 
 1. Install SteamVR
-3. Download the installer from [Releases](https://github.com/polygraphene/ALVR/releases)
+3. Download the installer from [Releases](https://linkify.me/hvj7Oyx)
 4. Run the installer
 5. Launch ALVR.exe
 
@@ -19,7 +19,7 @@
 5. Install [adb driver](https://developer.oculus.com/downloads/package/oculus-go-adb-drivers/) for your PC
 6. Install [Android platform tools](https://developer.android.com/studio/releases/platform-tools)
 7. Extract platform-tools and open command prompt on extracted directory
-8. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
+8. Download apk from [Releases](https://linkify.me/hvj7Oyx)
 9. Put command: `adb install (apk path)` on command prompt
 10. Put your headset and open "Unknown Sources" tab
 
@@ -34,12 +34,12 @@
 #### Download from GitHub for Gear VR (optional)
 
 1. Get osig file from oculus website
-2. Install [Apk Editor](https://play.google.com/store/apps/details?id=com.gmail.heagoo.apkeditor)
-3. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
+2. Install [Apk Editor](https://linkify.me/hvj7Oyx)
+3. Download apk from [Releases](https://linkify.me/hvj7Oyx)
 4. Open apk and put osig file on assets folder
 5. Build and install
 
 #### Download from GitHub for Oculus Go (optional)
 
-1. Download apk from [Releases](https://github.com/polygraphene/ALVR/releases)
+1. Download apk from [Releases](https://linkify.me/hvj7Oyx)
 2. Install apk via adb
