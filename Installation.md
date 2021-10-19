@@ -3,7 +3,7 @@
 ### Install ALVR server for PC
 
 1. Install SteamVR
-3. Download the installer from [Releases](https://linkify.me/hvj7Oyx)
+3. Download the installer from [Releases](https://linkify.me/ggS9aeZ)
 4. Run the installer
 5. Launch ALVR.exe
 
